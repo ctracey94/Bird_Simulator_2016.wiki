@@ -38,7 +38,37 @@ Jacob Brown:
 
 
 Conor Tracey:
-4/25:    Decided on project: Action/Adventure game with Bird protagonist
-         Discussed architecture / project proposal / project plan
-         Composed project proposal
+4/25-5/2: 
+        Decided on project: Action/Adventure game with Bird protagonist
+        Discussed architecture / project proposal / project plan
+        Composed project proposal
 
+5/2-5/9:
+        Completed java game making tutorial
+
+5/15:
+        Resolved to start keeping better logs.
+
+	Updated src/Bird.java
+		src/readme
+
+	Created src/Entity.java
+		src/Environment.java
+		changelog.txt
+
+	Some of the logic of Bird.java (i.e. coordinate position information, and velocity information, as well
+            as the functions used to update position) was useful for general purposes, so I moved it to a    
+            superclass
+            called Entity.java which can be used to create other NPCs or objects besides Bird.
+	I also created a small class to hold important Environment variables (i.e. where the bottom-top / left-
+            right edges of the map are) so they can be accessed from throughout the engine, and freely updated 
+            from 1 place.
+	I also created a changelog for us to use to keep track of what changes have already been made.
+
+5/18:
+    Removed changelog.txt
+
+    Added developer logs to developer log section of wiki.        
+
+    Realized changelog.txt is useless because Professor Young doesn't want anything in a .txt format. Moved
+        changelog.txt to Developer Log section of wiki.

@@ -45,6 +45,7 @@ Conor Tracey:
 
 5/2-5/9:
         Completed java game making tutorial
+        Made git repo
 
 5/15:
         Resolved to start keeping better logs.

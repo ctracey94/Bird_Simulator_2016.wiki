@@ -38,3 +38,7 @@ Jacob Brown:
 
 
 Conor Tracey:
+4/25:    Decided on project: Action/Adventure game with Bird protagonist
+         Discussed architecture / project proposal / project plan
+         Composed project proposal
+

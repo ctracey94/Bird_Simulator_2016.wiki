@@ -1,7 +1,9 @@
-## Welcome to the Bird_Simulator_2016 wiki!
+## Welcome to the Bird_Simulator_2016 Wiki
 Bird Simulator is a bird game app as the second project for CIS 422 taught by Michal Young in University of Oregon.
 
 ## Team "Riders"
+
+#### Mission Statement:
 
 ### Team Overview:
 
@@ -10,8 +12,6 @@ Bird Simulator is a bird game app as the second project for CIS 422 taught by Mi
 #### Zhibin Zhang
 
 #### Conor Tracey
-
-### Mission Statement:
 
 
 ## System Overview:
@@ -26,7 +26,7 @@ Bird Simulator is a bird game app as the second project for CIS 422 taught by Mi
 
 ### Actual Process:
 
-### Developer Log: 
+### Developer Logs: 
 
 ####Zhibin Zhang:
 4/25-5/2: decide to make a bird game;

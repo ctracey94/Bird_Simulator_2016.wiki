@@ -75,20 +75,21 @@ Conor Tracey:
 	I also created a changelog for us to use to keep track of what changes have already been made.
 
 5/18:
-    Removed changelog.txt
+    
+Removed changelog.txt
 
-    Added developer logs to developer log section of wiki.  
+Added developer logs to developer log section of wiki.  
 
-    Updated updated_src/BirdGamePackage/Bird.java
-            updated_src/BirdGamePackage/Entity.java
-            updated_src/BirdGamePackage/Environment.java
-            updated_src/BirdGamePackage/Main.java
+Updated updated_src/BirdGamePackage/Bird.java
+        updated_src/BirdGamePackage/Entity.java
+        updated_src/BirdGamePackage/Environment.java
+        updated_src/BirdGamePackage/Main.java
 
-    Realized changelog.txt is useless because Professor Young doesn't want anything in a .txt format. Moved
-        changelog.txt to Developer Log section of wiki.
-    Added a double jump feature to the Bird.jump() method
-    Added a method Bird.glide() which allows the bird to glide
-    Updated classes that affect bird to support double jump and glide functionality
+Realized changelog.txt is useless because Professor Young doesn't want anything in a .txt format. Moved
+    changelog.txt to Developer Log section of wiki.
+Added a double jump feature to the Bird.jump() method
+Added a method Bird.glide() which allows the bird to glide
+Updated classes that affect bird to support double jump and glide functionality
 
 5/19:
     Updated updated_src/BirdGamePackage/Bird.java

@@ -5,6 +5,12 @@ Bird Simulator is a bird game app as the second project for CIS 422 taught by Mi
 
 ### Team Overview:
 
+#### Jacob Brown
+
+#### Zhibin Zhang
+
+#### Conor Tracey
+
 ### Mission Statement:
 
 

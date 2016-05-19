@@ -92,6 +92,7 @@ Conor Tracey:
     Updated classes that affect bird to support double jump and glide functionality
 
 5/19:
+
     Updated updated_src/BirdGamePackage/Bird.java
             updated_src/BirdGamePackage/Main.java
 

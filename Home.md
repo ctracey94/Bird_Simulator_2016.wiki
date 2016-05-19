@@ -28,7 +28,7 @@ Bird Simulator is a bird game app as the second project for CIS 422 taught by Mi
 
 ### Developer Log: 
 
-Zhibin Zhang:
+####Zhibin Zhang:
 4/25-5/2: decide to make a bird game;
           initial research on architecture design;
           learning kilobolt tutorials.
@@ -42,16 +42,19 @@ Zhibin Zhang:
      
 
 
-Jacob Brown:
+####Jacob Brown:
 
 
-Conor Tracey:
+####Conor Tracey:
+
 4/25-5/2: 
+
         Decided on project: Action/Adventure game with Bird protagonist
         Discussed architecture / project proposal / project plan
         Composed project proposal
 
 5/2-5/9:
+
         Completed java game making tutorial
         Made git repo
 

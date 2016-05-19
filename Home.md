@@ -31,6 +31,8 @@ Zhibin Zhang:
 5/14: write BirdGamePackage.Main - loadMap().
 5/15: figure out how to run java applet project through terminal instead of eclipse; 
       solve dependency problem by switching UI from eclipse to browser.
+5/18-5/19: update loadMap()
+           write background.java (background cannot be scrolling) and correspondingly update Main.java;
      
 
 

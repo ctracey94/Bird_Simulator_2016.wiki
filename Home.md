@@ -83,3 +83,12 @@ Conor Tracey:
     Added a double jump feature to the Bird.jump() method
     Added a method Bird.glide() which allows the bird to glide
     Updated classes that affect bird to support double jump and glide functionality
+
+5/19:
+    Updated updated_src/BirdGamePackage/Bird.java
+            updated_src/BirdGamePackage/Main.java
+
+    Noticed in latest Main.java commit, some imports were forgotten that were keeping the code from working. 
+        fixed this.
+    Noticed an issue in Bird.java that caused the bird to slide when you jumped, then glided, then double jumped
+        fixed this.

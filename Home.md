@@ -44,6 +44,21 @@ Bird Simulator is a bird game app as the second project for CIS 422 taught by Mi
 
 ####Jacob Brown:
 
+5/?:
+     Set up game framework so everyone can start working on it.
+
+5/14:
+     I created a walk cycle for the bird in GraphicsGale.
+
+5/16:
+     Created one of the enemies (a weak robot), and made animations for the bird gliding and transforming into his dive-bomb pose. Looks really neat.
+
+5/18:
+     Met up with team to help each other out. Conor made some neat controls for the bird, Zhibin worked on Backgrounds. I worked on illustrating the background image.
+
+5/20:
+     IP - Currently working on background illustration. Created tile images to use.
+
 
 ####Conor Tracey:
 

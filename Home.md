@@ -84,14 +84,14 @@ Bird Simulator is a bird game app as the second project for CIS 422 taught by Mi
 	    src/Environment.java
 	    changelog.txt
 
-    Some of the logic of Bird.java (i.e. coordinate position information, and velocity information, as well
+    - Some of the logic of Bird.java (i.e. coordinate position information, and velocity information, as well
         as the functions used to update position) was useful for general purposes, so I moved it to a    
         superclass
         called Entity.java which can be used to create other NPCs or objects besides Bird.
-    I also created a small class to hold important Environment variables (i.e. where the bottom-top / left-
+    - I also created a small class to hold important Environment variables (i.e. where the bottom-top / left-
         right edges of the map are) so they can be accessed from throughout the engine, and freely updated 
         from 1 place.
-    I also created a changelog for us to use to keep track of what changes have already been made.
+    - I also created a changelog for us to use to keep track of what changes have already been made.
 
 5/18:
     
@@ -104,18 +104,29 @@ Bird Simulator is a bird game app as the second project for CIS 422 taught by Mi
         updated_src/BirdGamePackage/Environment.java
         updated_src/BirdGamePackage/Main.java
 
-    Realized changelog.txt is useless because Professor Young doesn't want anything in a .txt format. Moved
+    - Realized changelog.txt is useless because Professor Young doesn't want anything in a .txt format. Moved
         changelog.txt to Developer Log section of wiki.
-    Added a double jump feature to the Bird.jump() method
-    Added a method Bird.glide() which allows the bird to glide
-    Updated classes that affect bird to support double jump and glide functionality
+    - Added a double jump feature to the Bird.jump() method
+    - Added a method Bird.glide() which allows the bird to glide
+    - Updated classes that affect bird to support double jump and glide functionality
 
 5/19:
 
     Updated updated_src/BirdGamePackage/Bird.java
             updated_src/BirdGamePackage/Main.java
 
-    Noticed in latest Main.java commit, some imports were forgotten that were keeping the code from working. 
+    - Noticed in latest Main.java commit, some imports were forgotten that were keeping the code from working. 
         fixed this.
-    Noticed an issue in Bird.java that caused the bird to slide when you jumped, then glided, then double jumped
-        fixed this.
+    - Noticed an issue in Bird.java that caused the bird to slide when you jumped, then glided, then double  
+        jumped fixed this.
+
+5/20:
+
+    Updated updated_src/BirdGamePackage/Bird.java
+            updated_src/BirdGamePackage/Main.java
+            updated_src/BirdGamePackage/Environment.java
+
+    - Fixed an issue where rapidly tapping the A[move left] and D[move right] keys caused the bird to stop. Then
+        fixed some issues that resulted from fixing this issue.
+    - Fixed an issue where the gliding feature stopped movement after touching the ground. 
+    - Implemented dive bomb ability for bird.

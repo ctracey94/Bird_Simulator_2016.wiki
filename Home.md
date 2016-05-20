@@ -5,14 +5,26 @@ Bird Simulator is a bird game app as the second project for CIS 422 taught by Mi
 
 #### Mission Statement:
 
+The Riders are committed to creating a game that is fun to play, and portable across
+systems that use java. 
+
 ### Team Overview:
 
 #### Jacob Brown
 
+    Duties: Artist, Graphics Development, Lead Game Designer, Engine Development*
+
+        * Initial infrastructure, Mainloop
+
 #### Zhibin Zhang
+
+    Duties: Graphics Development
 
 #### Conor Tracey
 
+    Duties: Engine Development*, Game Designer
+
+        * Bird abilities and movement, entity interaction
 
 ## System Overview:
 
@@ -130,3 +142,4 @@ Bird Simulator is a bird game app as the second project for CIS 422 taught by Mi
         fixed some issues that resulted from fixing this issue.
     - Fixed an issue where the gliding feature stopped movement after touching the ground. 
     - Implemented dive bomb ability for bird.
+    - Did some work on the wiki.

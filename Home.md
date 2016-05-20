@@ -3,7 +3,7 @@ Bird Simulator 2016 is an action/adventure platforming game designed in java 7.
 It was designed as the Rider Team's second project for CIS 422 taught by Professor 
 Michal Young at the University of Oregon (spring term, 2016).
 
-## Team "Riders"
+## Team Name: "The Riders"
 
 #### Mission Statement:
 

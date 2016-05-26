@@ -145,3 +145,24 @@ systems that use java.
     - Fixed an issue where the gliding feature stopped movement after touching the ground. 
     - Implemented dive bomb ability for bird.
     - Did some work on the wiki.
+
+5/24:
+
+    Created Enemy,java
+            Robot_weak.java
+            Robot_helmet.java
+            Robot_fire.java
+
+    Updated Bird.java
+            Entity.java
+            Main.java
+
+    - Created enemies
+    - changed entity to accommodate Enemy.java
+    - changed bird and main to allow them to interact with Enemy.java
+
+5/25:
+
+    - unified package name
+    - worked on collision 
+    - made an enemies list in Environment.java

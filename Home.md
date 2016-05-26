@@ -30,9 +30,16 @@ systems that use java.
 
 ## System Overview:
 
+    Bird_Simulator_2016 utilizes a classic Model-View-Controller style architecture.
 
 ## User Manual:
 
+    Controls:
+        W - Jump
+        A - Move left
+        D - Move right
+        K - glide
+        S - Divebomb (if gliding)
 
 ## Planning & History
 

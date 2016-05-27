@@ -78,7 +78,10 @@ systems that use java.
      Met up with team to help each other out. Conor made some neat controls for the bird, Zhibin worked on Backgrounds. I worked on illustrating the background image.
 
 5/20:
-     IP - Currently working on background illustration. Created tile images to use.
+     Currently working on background illustration. Created tile images to use.
+
+5/24 - 5/26:
+     Put early collision detection in for bird (not great, but it'll do). Put in tile system. Made it so you can scroll both ways. Adapted Conor's Enemy classes and created two enemy objects in the game so far as a test. Added all the animation frames. Finalized background (again, not great, but it'll do). So very tired.
 
 
 ####Conor Tracey:
